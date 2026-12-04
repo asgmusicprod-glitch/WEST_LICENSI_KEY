@@ -1,0 +1,12 @@
+{
+  "name": "west-license-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WEST license issuing and validation API",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
